@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+*.pyc
+.idea/
+.vscode/
+.env
+data/*.csv
+data/*.parquet
+data/*.db
+*.cbm
+*.pkl
+catboost_info/
+artifacts/
+artifacts_ensemble/
+artifacts_ensemble_no_outliers/
+.DS_Store
